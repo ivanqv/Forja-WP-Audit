@@ -24,7 +24,7 @@ No WordPress plugin required. No database. No modifications to your website.
 
 ## Features
 
-The following capabilities define the initial development roadmap.
+What v0.1.0 does today. Planned work is listed in the [Roadmap](#roadmap).
 
 ### 1. Duplicate Image Detection
 
